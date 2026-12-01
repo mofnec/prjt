@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <link rel="stylesheet" href="prjt.css" />
+  <title>Réserver un essai</title>
+</head>
+<body>
+  <section id="profil">
+    <div class="cont">
+      <h2>Réserver un essai ou demander un devis</h2>
+      <form method="post" action="#">
+        <fieldset>
+          <legend>Vos coordonnées</legend>
+          <p>
+            <label for="nom">Nom et prénom</label><br/>
+            <input class="champ" type="text" name="nom" id="nom" placeholder="" maxlength="40" required/>
+          </p>
+          <p>
+            <label for="email">Votre e-mail</label><br />
+            <input class="champ" type="email" name="email" id="email" placeholder="" required/>
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Votre projet d'achat</legend>
+          <p>
+            <label for="modele_choisi">Modèle qui vous intéresse:</label><br/>
+            <select class="champ" name="modele_choisi" id="modele_choisi">
+              <optgroup label="Citadines">
+                <option value="clio" selected>Renault Clio V(66,950 DT)</option>
+                <option value="208">Peugeot 208 Allure(59,990 DT)</option>
+              </optgroup>
+              <optgroup label="Compactes & SUV">
+                <option value="golf">Volkswagen Golf 8(117,980 DT)</option>
+                <option value="duster">Dacia Duster Journey(106,950 DT)</option>
+              </optgroup>
+              <optgroup label="Électrique & Sport">
+                <option value="tesla">Tesla Model 3(115,890 DT)</option>
+                <option value="mustang">Ford Mustang GT V8(195,000 DT)</option>
+              </optgroup>
+            </select>
+          </p>
+          <p>Mode de paiement envisagé:<br/>
+            <input type="radio" name="paiement" value="comptant" id="comptant" checked/> <label for="comptant">Paiement comptant</label><br/>
+            <input type="radio" name="paiement" value="credit" id="credit"/> <label for="credit">Crédit auto</label><br/>
+            <input type="radio" name="paiement" value="loa" id="loa"/> <label for="loa">Location avec Option d'Achat (LOA)</label>
+          </p>
+          <p>Options souhaitées:<br/>
+            <input type="checkbox" name="essai" id="essai" checked/><label for="essai">Réserver un essai routier</label><br/>
+            <input type="checkbox" name="reprise" id="reprise"/><label for="reprise">Faire estimer la reprise de mon véhicule actuel</label><br/>
+            <input type="checkbox" name="extension" id="extension"/> <label for="extension">Ajouter une extension de garantie 3 ans</label>
+          </p>
+          <p>
+            <label for="commentaire">Précisions (modèle à reprendre,disponibilités pour l'essai...):</label><br/>
+            <textarea class="champ" name="commentaire" id="commentaire" rows="4" cols="40"></textarea>
+          </p>
+        </fieldset>
+
+        <p>
+          <input class="bouton" type="submit" value="Envoyer ma demande"/>
+          <input class="bouton" type="reset" value="Effacer"/>
+        </p>
+      </form>
+    </div>
+  </section>
+
+  <section id="conclusion">
+    <div class="cont">
+      <p class="merci">Un conseiller vous recontacte sous 2 heures ouvrées</p>
+    </div>
+  </section>
+</body>
+</html>
